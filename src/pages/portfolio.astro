@@ -20,23 +20,23 @@ import Layout from '../layouts/Layout.astro';
     <!-- Masonry grid -->
     <div class="columns-2 md:columns-3 gap-4 space-y-4">
       {[
-        { file: 'portfolio-01', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-02', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-03', aspect: 'aspect-square' },
-        { file: 'portfolio-04', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-05', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-06', aspect: 'aspect-[4/5]' },
-        { file: 'portfolio-07', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-08', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-09', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-10', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-11', aspect: 'aspect-[3/4]' },
-        { file: 'portfolio-12', aspect: 'aspect-[3/4]' },
-      ].map(({ file, aspect }) => (
+        { file: 'portfolio-01', aspect: 'aspect-[3/4]', alt: 'Professional portrait by Steny Neron Photography, Rahway NJ' },
+        { file: 'portfolio-02', aspect: 'aspect-[3/4]', alt: 'Studio headshot session at Steny Neron Photography, New Jersey' },
+        { file: 'portfolio-03', aspect: 'aspect-square', alt: 'Professional headshot by Steny Neron, Union County NJ photographer' },
+        { file: 'portfolio-04', aspect: 'aspect-[3/4]', alt: 'Portrait photography session by Steny Neron, Rahway NJ' },
+        { file: 'portfolio-05', aspect: 'aspect-[3/4]', alt: 'LinkedIn headshot by Steny Neron Photography, New Jersey' },
+        { file: 'portfolio-06', aspect: 'aspect-[4/5]', alt: 'Branding portrait session by Steny Neron Photography, Rahway NJ' },
+        { file: 'portfolio-07', aspect: 'aspect-[3/4]', alt: 'Professional headshot photograph by Steny Neron, Essex County NJ' },
+        { file: 'portfolio-08', aspect: 'aspect-[3/4]', alt: 'Studio portrait by Steny Neron Photography, Middlesex County NJ' },
+        { file: 'portfolio-09', aspect: 'aspect-[3/4]', alt: 'Executive headshot by Steny Neron Photography, Rahway NJ' },
+        { file: 'portfolio-10', aspect: 'aspect-[3/4]', alt: 'Creative portrait session by Steny Neron, New Jersey' },
+        { file: 'portfolio-11', aspect: 'aspect-[3/4]', alt: 'Professional portrait by Steny Neron Photography, Union County NJ' },
+        { file: 'portfolio-12', aspect: 'aspect-[3/4]', alt: 'Corporate headshot session by Steny Neron Photography, Rahway NJ' },
+      ].map(({ file, aspect, alt }) => (
         <div class={`${aspect} overflow-hidden bg-stone-200 break-inside-avoid`}>
           <img
             src={`/images/${file}.jpg`}
-            alt="Portrait by Steny Neron Photography"
+            alt={alt}
             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
             loading="lazy"
           />

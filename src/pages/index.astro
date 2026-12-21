@@ -66,8 +66,8 @@ const testimonials = [
 ---
 
 <Layout
-  title="Steny Neron Photography | Headshots & Portraits | Union, Essex & Middlesex County NJ"
-  description="Professional headshot and portrait photography in Rahway, NJ. Serving Union County, Essex County, and Middlesex County. Get a custom quote today."
+  title="Professional Headshots & Portraits | Rahway, NJ | Steny Neron Photography"
+  description="Professional headshot and portrait photographer in Rahway, NJ. Serving Union, Essex, and Middlesex County. Studio sessions, corporate headshot days, and on-location portraits."
 >
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
@@ -75,7 +75,7 @@ const testimonials = [
   <section class="relative h-[90vh] min-h-[560px] flex items-center justify-center overflow-hidden bg-stone-200">
     <img
       src="/images/portfolio-03.jpg"
-      alt="Professional headshot by Steny Neron Photography"
+      alt="Professional headshot session at Steny Neron Photography studio in Rahway, NJ"
       class="absolute inset-0 w-full h-full object-cover object-top"
     />
     <div class="absolute inset-0 bg-stone-900/50"></div>
@@ -84,6 +84,7 @@ const testimonials = [
       <h1 class="font-serif text-5xl md:text-7xl font-semibold leading-tight mb-6">
         Your Image.<br />Elevated.
       </h1>
+      <p class="sr-only">Professional headshot and portrait photographer in Rahway, NJ — serving Union, Essex, and Middlesex County.</p>
       <p class="text-lg md:text-xl text-white/80 max-w-xl mx-auto mb-10 font-light leading-relaxed">
         Professional headshots and portraits that make a lasting first impression. Studio sessions designed around you.
       </p>
@@ -102,7 +103,7 @@ const testimonials = [
   <!-- About teaser -->
   <section class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center">
     <div class="aspect-[4/5] overflow-hidden">
-      <img src="/images/portfolio-01.jpg" alt="Portrait photography by Steny Neron" class="w-full h-full object-cover" />
+      <img src="/images/portfolio-01.jpg" alt="Portrait photograph taken at Steny Neron Photography studio in Rahway, NJ" class="w-full h-full object-cover" />
     </div>
     <div>
       <p class="text-xs uppercase tracking-[0.25em] text-gold mb-4">About</p>
@@ -181,7 +182,7 @@ const testimonials = [
       </a>
     </div>
     <div class="aspect-[4/3] overflow-hidden bg-stone-200">
-      <img src="/images/portfolio-12.jpg" alt="Corporate headshot day by Steny Neron Photography" class="w-full h-full object-cover" style="object-position: 50% 20%;" />
+      <img src="/images/portfolio-12.jpg" alt="Corporate headshot day at Steny Neron Photography studio in Rahway, NJ" class="w-full h-full object-cover" style="object-position: 50% 20%;" />
     </div>
   </section>
 
@@ -193,9 +194,16 @@ const testimonials = [
       <p class="text-stone-500 max-w-md mx-auto">Every session tells a story. Browse a selection of recent headshots and portraits.</p>
     </div>
     <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-      {['hero','about','portfolio-02','portfolio-04','portfolio-05','portfolio-06'].map(img => (
+      {[
+        { file: 'hero', alt: 'Professional headshot by Steny Neron Photography, Rahway NJ' },
+        { file: 'about', alt: 'Portrait session at Steny Neron Photography studio, Rahway NJ' },
+        { file: 'portfolio-02', alt: 'Professional headshot photograph, Steny Neron Photography NJ' },
+        { file: 'portfolio-04', alt: 'Studio portrait by Steny Neron, Union County NJ photographer' },
+        { file: 'portfolio-05', alt: 'LinkedIn headshot session at Steny Neron Photography, Rahway NJ' },
+        { file: 'portfolio-06', alt: 'Branding portrait by Steny Neron Photography, New Jersey' },
+      ].map(({ file, alt }) => (
         <div class="aspect-[3/4] overflow-hidden bg-stone-200">
-          <img src={`/images/${img}.jpg`} alt="Portrait by Steny Neron Photography" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          <img src={`/images/${file}.jpg`} alt={alt} class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
         </div>
       ))}
     </div>

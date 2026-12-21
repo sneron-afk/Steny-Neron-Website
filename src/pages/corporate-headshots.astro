@@ -149,6 +149,45 @@ const structuredData = {
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section class="bg-stone-100 py-20 px-6">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-3">Common Questions</p>
+        <h2 class="font-serif text-4xl font-semibold text-stone-800">Frequently Asked Questions</h2>
+      </div>
+      <div class="space-y-6">
+        {[
+          {
+            q: "How far in advance should we book?",
+            a: "We recommend booking at least 2–3 weeks out, especially for larger teams or on-site visits. For small groups of 5 or fewer, we can often accommodate shorter notice. Reach out early to lock in your preferred date."
+          },
+          {
+            q: "How many people can you photograph in one day?",
+            a: "Each session is scheduled in 15–20 minute slots. A full headshot day comfortably covers 15–25 employees depending on your team's schedule. For larger organizations, we can plan a multi-day engagement."
+          },
+          {
+            q: "Do you travel to offices outside of Rahway?",
+            a: "Yes. We serve all of Northern and Central New Jersey, including Union, Essex, and Middlesex counties. Travel fees may apply depending on distance — we'll include that detail in your custom quote."
+          },
+          {
+            q: "How will employees receive their photos?",
+            a: "Each team member gets their own private online gallery where they can review and download their retouched, high-resolution files. No sorting through a shared folder."
+          },
+          {
+            q: "How long until photos are delivered?",
+            a: "Retouched headshots are typically delivered within 5–7 business days of your session. Rush delivery can be arranged for an additional fee — just let us know when you inquire."
+          },
+        ].map(({ q, a }) => (
+          <div class="bg-white border border-stone-200 p-8">
+            <h3 class="font-serif text-xl font-semibold text-stone-800 mb-3">{q}</h3>
+            <p class="text-stone-600 leading-relaxed text-sm">{a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section class="bg-stone-800 py-20 px-6 text-center">
     <div class="max-w-2xl mx-auto">
